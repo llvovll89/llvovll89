@@ -72,7 +72,7 @@ React · TypeScript 기반 프론트엔드를 중심으로, Spring Boot 백엔�
       <br /><br />
       <code>React</code> <code>Firebase</code> <code>Recharts</code> <code>PWA</code>
       <br /><br />
-      <a href="https://household-account-book-beta.vercel.app">🔗 Live</a> · <a href="https://github.com/llvovll89/household_account_book">💻 Code</a>
+      <a href="https://balance-plan.vercel.app">🔗 Live</a> · <a href="https://github.com/llvovll89/household_account_book">💻 Code</a>
     </td>
     <td width="50%" valign="top">
       <h4>🎮 GH ARCADE</h4>
